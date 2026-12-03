@@ -882,6 +882,54 @@ button:focus-visible {
   font-weight: 600;
 }
 
+/* DESCRIPTION */
+
+.info-description {
+  padding: 20px;
+
+  background: #f4f8fd;
+
+  border-radius: 14px;
+
+  border: 1px solid #e5edf7;
+}
+
+.info-description p {
+  font-family: "Segoe UI", Arial, sans-serif;
+
+  font-size: 15px;
+
+  color: #0f172a;
+
+  line-height: 1.8;
+
+  text-align: justify;
+
+  text-justify: inter-word;
+
+  margin-bottom: 14px;
+}
+
+.info-description p:last-child {
+  margin-bottom: 0;
+}
+
+.info-tagline {
+  font-family: "Segoe UI", Arial, sans-serif;
+
+  font-weight: 700;
+
+  font-size: 15px;
+
+  color: #2f80ff;
+
+  line-height: 1.4;
+
+  margin-top: 12px;
+
+  display: inline-block;
+}
+
 /* ========================================
    PRODI
 ======================================== */
@@ -965,11 +1013,13 @@ button:focus-visible {
 
   display: grid;
 
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
 
   gap: 12px;
 
   border-top: 1px dashed #dbe7f5;
+
+  text-align: center;
 }
 
 .prodi-facts span {
